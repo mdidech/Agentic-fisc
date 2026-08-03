@@ -1,0 +1,39 @@
+{
+  "version": "CGI-2026",
+  "date_reference": "2026-01-01",
+  "note": "Depuis le 01/01/2026, le Maroc n'applique plus que deux taux de TVA (20% et 10%). Les taux de 7% et 14% sont supprimes.",
+  "regimes": {
+    "TAUX_20": {
+      "libelle": "Taux normal",
+      "taux": 0.20,
+      "article": "art. 99-A",
+      "droit_a_deduction": true,
+      "mention_facture": "TVA au taux normal de 20% (art. 99-A du CGI).",
+      "description": "Taux de droit commun applicable par defaut : conseil, informatique, travaux, majorite des biens et services."
+    },
+    "TAUX_10": {
+      "libelle": "Taux reduit",
+      "taux": 0.10,
+      "article": "art. 99-B",
+      "droit_a_deduction": true,
+      "mention_facture": "TVA au taux reduit de 10% (art. 99-B du CGI).",
+      "description": "Restauration, hotellerie, services bancaires, eau de distribution, transport urbain et routier."
+    },
+    "EXO_91": {
+      "libelle": "Exonere sans droit a deduction",
+      "taux": 0.0,
+      "article": "art. 91",
+      "droit_a_deduction": false,
+      "mention_facture": "Exonere de TVA en vertu de l'article 91 du CGI (sans droit a deduction).",
+      "description": "Pain, lait, sucre brut, fournitures scolaires, savon de menage."
+    },
+    "EXO_92": {
+      "libelle": "Exonere avec droit a deduction",
+      "taux": 0.0,
+      "article": "art. 92",
+      "droit_a_deduction": true,
+      "mention_facture": "Exonere de TVA en vertu de l'article 92 du CGI (avec droit a deduction).",
+      "description": "Medicaments, exportations, matieres fertilisantes."
+    }
+  }
+}
